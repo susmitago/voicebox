@@ -506,6 +506,8 @@ Found a security vulnerability? Please report it responsibly. See [SECURITY.md](
 
 ## Model licences
 
+Before distributing audio, review the [responsible use guidance](RESPONSIBLE_USE.md) alongside the model terms below.
+
 Voicebox's code is MIT, but each model's weights carry their own licence. Where an engine's code and weights are licensed differently, this table lists the weights licence, which is what governs the audio and text you generate. The Models page and the engine picker show the same licence as a badge.
 
 | Model | Licence | Commercial use | Weights |
